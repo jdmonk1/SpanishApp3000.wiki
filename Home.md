@@ -1,4 +1,5 @@
 # Welcome to the SpanishApp3000 wiki!
+This is a Spanish app for studying verb conjugations
 
 # To add a Verb to Library:
 1. Select the verb of choice and press updatae.
