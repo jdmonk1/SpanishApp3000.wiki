@@ -46,7 +46,7 @@ to complete transaction or cancel to not.
 hold ALT + 0225 = á
 hold ALT + 0193 = Á
 
-### Library Main Screen
+## Library Main Screen
 
 
 ![Library Main Screen](https://i.postimg.cc/BZ107QGT/Library-Main-Page.png)
